@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # weather_now
 
 A new Flutter project.
@@ -19,3 +20,25 @@ samples, guidance on mobile development, and a full API reference.
 =======
 # FA24-BSE-112-MAD_task
 >>>>>>> 0ae526604bf1341279fccbf862954353a78bc769
+=======
+# FA24-BSE-112-MAD_task
+
+## WeatherNow - Flutter Weather App
+
+WeatherNow is a weather application developed using Flutter.
+
+### Features
+- Search weather by city name
+- Display current temperature
+- Show weather conditions
+- Display humidity and wind speed
+- Show feels-like temperature
+- Save weather search history
+- Delete saved weather records
+
+### Technologies Used
+- Flutter
+- Dart
+- Open-Meteo Weather API
+- SQLite Database
+>>>>>>> origin/main
