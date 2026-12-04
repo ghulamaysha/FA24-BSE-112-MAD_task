@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # weather_now
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# FA24-BSE-112-MAD_task
+>>>>>>> 0ae526604bf1341279fccbf862954353a78bc769
